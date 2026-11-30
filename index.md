@@ -1,11 +1,11 @@
 ---
-title: "Kids Tasks: Privacy Policy"
+title: "Dekita: Privacy Policy"
 ---
 
 
-_Last updated: October 11, 2026_
+_Last updated: November 30, 2026_
 
-Kids Tasks ("the app") helps families build daily routines for their children. We designed it so that **no personal information ever leaves your device**.
+Dekita ("the app") helps families build daily routines for their children. We designed it so that **no personal information ever leaves your device**.
 
 ## What the app stores
 
